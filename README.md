@@ -114,7 +114,7 @@ fetches and stores live weather data.
 
 Streamlit auto refreshes to show latest readings.
 
-✔️ Graceful Shutdown***
+✔️ Graceful Shutdown
 
 Pressing `Ctrl+C` in the main terminal automatically terminates both the ETL process and the Streamlit server cleanly.
 
